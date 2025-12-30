@@ -11,3 +11,8 @@ sky:
     access-key-id: LTAI5tFNhH647H7SAXAM3vet
     access-key-secret: LMEIt4ftbLc7LJ6zzo6ygHj1QPhHkj
     bucket-name: project--sky-itcast
+  redis:
+    host: localhost
+    port: 6379
+    password: 123456
+    database: 10
